@@ -1,4 +1,4 @@
-Side bar test
-
-[Home](Home)
-[Other Page](Other)
+* [Home](Home)
+* [Configuring Applications](ConfiguringApplications)
+* [Issuing Commands](IssuingCommands)
+* [Updating](Updating)
