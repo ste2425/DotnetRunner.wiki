@@ -1,4 +1,4 @@
 Side bar test
 
-[Home](Home.md)
-[Other Page](Other.md)
+[Home](Home)
+[Other Page](Other)
