@@ -1,5 +1,6 @@
 * [Home](Home)
-* [Preferences](Preferences)
-* [Configuring Applications](ConfiguringApplications)
+* Options
+    * [Configuring Applications](ConfiguringApplications)
+    * [Preferences](Preferences)
 * [Issuing Commands](IssuingCommands)
 * [Updating](Updating)
