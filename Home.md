@@ -7,3 +7,7 @@ Dotnet Runner is a simple application intended to make launching of .NET Core ap
 It provides the ability to monitor the log output from executing multiple .Net CLI commands.
 
 All of which can be run in one batch across all loaded applications.
+
+<p align="center">
+    <img src="./assets/homepage.png" width="600px">
+</p>
