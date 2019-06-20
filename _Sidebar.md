@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Node PTY and satellite Dotnet processes](NodePTYandSatelliteDotnetProcesses)
 * Options
     * [Configuring Applications](ConfiguringApplications)
     * [Preferences](Preferences)
